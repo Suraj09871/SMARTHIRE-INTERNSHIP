@@ -1,0 +1,28 @@
+.admin-login-container { min-height: calc(100vh - 65px); display: flex; align-items: center; justify-content: center; padding: 2rem; background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 40%, #172554 70%, #0f172a 100%); position: relative; overflow: hidden; }
+.admin-bg-orb { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.3; pointer-events: none; }
+.admin-bg-orb-1 { width: 400px; height: 400px; background: #6366f1; top: -100px; right: -100px; animation: adminOrbFloat1 8s ease-in-out infinite; }
+.admin-bg-orb-2 { width: 300px; height: 300px; background: #8b5cf6; bottom: -80px; left: -80px; animation: adminOrbFloat2 10s ease-in-out infinite; }
+@keyframes adminOrbFloat1 { 0%,100%{transform:translate(0,0) scale(1)} 50%{transform:translate(-40px,30px) scale(1.1)} }
+@keyframes adminOrbFloat2 { 0%,100%{transform:translate(0,0) scale(1)} 50%{transform:translate(30px,-40px) scale(1.15)} }
+.admin-login-card { background: rgba(255,255,255,0.07); backdrop-filter: blur(24px); border-radius: 20px; padding: 3rem; width: 100%; max-width: 440px; border: 1px solid rgba(255,255,255,0.12); box-shadow: 0 8px 32px rgba(0,0,0,0.4); position: relative; z-index: 1; animation: adminCardSlideUp 0.6s ease-out; }
+@keyframes adminCardSlideUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+.admin-login-header { text-align: center; margin-bottom: 2rem; }
+.admin-shield-icon { width: 72px; height: 72px; border-radius: 18px; background: linear-gradient(135deg, #6366f1, #8b5cf6); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem; font-size: 1.8rem; color: white; box-shadow: 0 8px 24px rgba(99,102,241,0.4); }
+.admin-login-header h2 { font-size: 1.8rem; font-weight: 700; color: #f1f5f9; margin-bottom: 0.4rem; }
+.admin-login-subtitle { color: #94a3b8; font-size: 0.95rem; text-transform: uppercase; font-weight: 500; letter-spacing: 0.02em; }
+.admin-error-msg { background: rgba(239,68,68,0.15); color: #fca5a5; padding: 12px 16px; border-radius: 10px; margin-bottom: 1.5rem; font-size: 0.9rem; border: 1px solid rgba(239,68,68,0.25); display: flex; align-items: center; }
+.admin-form-group { margin-bottom: 1.2rem; }
+.admin-form-group label { display: flex; align-items: center; margin-bottom: 8px; font-weight: 500; color: #cbd5e1; font-size: 0.9rem; }
+.admin-form-group input { width: 100%; padding: 14px 16px; background: rgba(255,255,255,0.06); border: 1.5px solid rgba(255,255,255,0.12); border-radius: 12px; font-size: 1rem; color: #f1f5f9; transition: all 0.3s; box-sizing: border-box; font-family: inherit; }
+.admin-form-group input::placeholder { color: #64748b; }
+.admin-form-group input:focus { border-color: #6366f1; outline: none; box-shadow: 0 0 0 3px rgba(99,102,241,0.2); background: rgba(255,255,255,0.08); }
+.admin-login-btn { width: 100%; padding: 14px; background: linear-gradient(135deg, #6366f1, #8b5cf6); color: white; border: none; border-radius: 12px; font-size: 1.05rem; font-weight: 600; cursor: pointer; transition: all 0.3s; margin-top: 0.5rem; display: flex; align-items: center; justify-content: center; font-family: inherit; }
+.admin-login-btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(99,102,241,0.45); }
+.admin-login-btn:disabled { opacity: 0.7; cursor: not-allowed; }
+.admin-btn-loading { display: flex; align-items: center; gap: 10px; }
+.admin-spinner { width: 18px; height: 18px; border: 2.5px solid rgba(255,255,255,0.3); border-top-color: white; border-radius: 50%; animation: adminSpin 0.7s linear infinite; }
+@keyframes adminSpin { to{transform:rotate(360deg)} }
+.admin-login-footer { text-align: center; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.08); }
+.admin-back-link { color: #94a3b8; font-size: 0.9rem; font-weight: 500; display: inline-flex; align-items: center; transition: color 0.2s; text-decoration: none; }
+.admin-back-link:hover { color: #c4b5fd; }
+@media (max-width: 480px) { .admin-login-card { padding: 2rem 1.5rem; } .admin-login-header h2 { font-size: 1.5rem; } .admin-shield-icon { width: 60px; height: 60px; font-size: 1.5rem; } }

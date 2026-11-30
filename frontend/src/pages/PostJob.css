@@ -1,0 +1,6 @@
+.post-job-container { min-height: calc(100vh - 65px); display: flex; align-items: flex-start; justify-content: center; padding: 2rem; background: #f8fafc; }
+.post-job-card { background: white; border-radius: 16px; padding: 3rem; width: 100%; max-width: 700px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); margin-top: 1rem; }
+.post-job-card h2 { font-size: 1.8rem; color: #1e293b; margin-bottom: 0.5rem; }
+.post-job-subtitle { color: #64748b; margin-bottom: 2rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 600px) { .form-row { grid-template-columns: 1fr; } .post-job-card { padding: 1.5rem; } }

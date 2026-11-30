@@ -1,0 +1,68 @@
+.dashboard { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; }
+.dashboard-banner { border-radius: 16px; padding: 2rem 2.5rem; display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem; position: relative; overflow: hidden; color: white; }
+.dashboard-banner-admin { background: linear-gradient(135deg, #7c3aed, #a78bfa, #6d28d9); }
+.dashboard-banner-employer { background: linear-gradient(135deg, #d97706, #fbbf24, #b45309); }
+.dashboard-banner-candidate { background: linear-gradient(135deg, #2563eb, #60a5fa, #1e40af); }
+.banner-icon { font-size: 2.5rem; opacity: 0.9; background: rgba(255,255,255,0.2); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 14px; flex-shrink: 0; }
+.banner-text h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 4px; }
+.banner-text p { opacity: 0.9; font-size: 1rem; }
+.banner-role-tag { position: absolute; top: 1.5rem; right: 1.5rem; background: rgba(255,255,255,0.25); backdrop-filter: blur(10px); padding: 6px 16px; border-radius: 20px; font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; }
+.dashboard-welcome-card { background: white; border-radius: 16px; padding: 2.5rem; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+.dashboard-welcome-card h2 { font-size: 1.5rem; color: #1e293b; margin-bottom: 0.8rem; }
+.dashboard-welcome-card p { color: #64748b; font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem; }
+.dashboard-quick-links { display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+.quick-link { display: flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 12px; font-weight: 600; font-size: 0.95rem; transition: all 0.2s; text-decoration: none; border: 1px solid #e2e8f0; background: white; color: #1e293b; }
+.quick-link:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.quick-link-admin { border-color: #c4b5fd; color: #7c3aed; }
+.quick-link-admin:hover { background: #f5f3ff; }
+.quick-link-profile { border-color: #bfdbfe; color: #2563eb; }
+.quick-link-profile:hover { background: #eff6ff; }
+.quick-link-jobs { border-color: #bbf7d0; color: #16a34a; }
+.quick-link-jobs:hover { background: #f0fdf4; }
+.quick-link-resume { border-color: #fde68a; color: #d97706; }
+.quick-link-resume:hover { background: #fffbeb; }
+.quick-link-post { border-color: #fde68a; color: #d97706; }
+.quick-link-post:hover { background: #fffbeb; }
+.stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.2rem; margin-bottom: 2rem; }
+.stat-card { background: white; border-radius: 14px; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; border: 1px solid #f1f5f9; box-shadow: 0 2px 8px rgba(0,0,0,0.03); }
+.stat-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+.stat-card-blue .stat-icon { background: #dbeafe; color: #2563eb; }
+.stat-card-green .stat-icon { background: #d1fae5; color: #059669; }
+.stat-card-yellow .stat-icon { background: #fef3c7; color: #d97706; }
+.stat-card-red .stat-icon { background: #fee2e2; color: #dc2626; }
+.stat-card h3 { color: #64748b; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; margin-bottom: 4px; }
+.stat-value { font-size: 2rem; font-weight: 700; color: #1e293b; }
+.section-heading { font-size: 1.4rem; color: #1e293b; margin-bottom: 1.2rem; font-weight: 600; }
+.applications-list { display: flex; flex-direction: column; gap: 0.75rem; }
+.application-card { background: white; border-radius: 12px; padding: 1.3rem 1.5rem; display: flex; justify-content: space-between; align-items: center; border: 1px solid #e2e8f0; transition: all 0.2s; }
+.application-card:hover { box-shadow: 0 4px 15px rgba(0,0,0,0.06); border-color: #cbd5e1; }
+.active-card { border-color: #f59e0b; background: #fffbeb; }
+.app-info h3 { font-size: 1.1rem; color: #1e293b; margin-bottom: 4px; }
+.app-company { color: #64748b; font-size: 0.9rem; margin-bottom: 2px; }
+.app-date { color: #94a3b8; font-size: 0.85rem; }
+.status-badge { padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; text-transform: capitalize; }
+.status-pending { background: #fef3c7; color: #d97706; }
+.status-reviewed { background: #dbeafe; color: #2563eb; }
+.status-shortlisted { background: #d1fae5; color: #059669; }
+.status-rejected { background: #fee2e2; color: #dc2626; }
+.status-active { background: #d1fae5; color: #059669; }
+.employer-content { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+.applicants-section { background: white; padding: 1.5rem; border-radius: 14px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+.applicants-header { display: flex; justify-content: space-between; align-items: center; }
+.btn-close { background: none; border: none; font-size: 1.5rem; color: #64748b; cursor: pointer; }
+.applicant-card { background: #f8fafc; border-radius: 10px; padding: 1.2rem; display: flex; justify-content: space-between; align-items: center; border: 1px solid #f1f5f9; }
+.applicant-info h4 { color: #1e293b; margin-bottom: 4px; }
+.applicant-info p { color: #64748b; font-size: 0.9rem; margin-bottom: 6px; }
+.action-btns { display: flex; gap: 8px; }
+.btn-view-apps { background: transparent; color: #d97706; border: 1px solid #d97706; padding: 8px 14px; border-radius: 8px; font-weight: 500; cursor: pointer; font-size: 0.85rem; display: flex; align-items: center; transition: all 0.2s; }
+.btn-view-apps:hover { background: #fffbeb; }
+.btn-shortlist { background: #10b981; color: white; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: 500; font-size: 0.85rem; }
+.btn-reject { background: #ef4444; color: white; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: 500; font-size: 0.85rem; }
+.no-applicants { color: #94a3b8; text-align: center; padding: 2rem; }
+.empty-state { text-align: center; padding: 3rem; background: white; border-radius: 14px; border: 1px dashed #cbd5e1; color: #64748b; }
+.empty-icon { font-size: 2.5rem; color: #cbd5e1; margin-bottom: 1rem; }
+.empty-action-btn { display: inline-block; margin-top: 1rem; padding: 10px 24px; background: #2563eb; color: white; border-radius: 8px; font-weight: 600; text-decoration: none; transition: background 0.2s; }
+.empty-action-btn:hover { background: #1d4ed8; }
+.loading-text { color: #64748b; text-align: center; padding: 2rem; }
+@media (max-width: 900px) { .employer-content { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .dashboard-banner { flex-direction: column; text-align: center; padding: 1.5rem; } .banner-role-tag { position: static; margin-top: 0.5rem; } .application-card { flex-direction: column; align-items: flex-start; gap: 1rem; } .stats-row { grid-template-columns: 1fr 1fr; } }
