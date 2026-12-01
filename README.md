@@ -120,21 +120,6 @@ npm start
 ```
 Frontend runs at `http://localhost:3000`.
 
----
-
-## 🔑 Default Accounts
-
-- **Admin Account:**
-  - Email: `admin@hireprep.com`
-  - Password: `admin123`
-  - Portal: `http://localhost:3000/admin-login`
-
-- **Sample Recruiter Account:**
-  - Email: `recruiter@techcorp.com`
-  - Password: `recruiter123`
-
-- **Candidates:**
-  - Create any new account via `http://localhost:3000/register` selecting role **Candidate**.
 
 ---
 
